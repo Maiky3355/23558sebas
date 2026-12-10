@@ -3071,7 +3071,7 @@
         "Artículo": 328,
         "Descripción": "CARTUCHOS THE THOR BLISTER 5U",
         "Unidad": "Pieza",
-        "Venta": "5999,99",
+        "Venta": "6500,00",
         "Descuento": "0,00",
         "Inventario": "27",
         "Disponible": "",
@@ -3105,7 +3105,7 @@
                 "codigo": "",
                 "stock": 2,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3116,7 +3116,7 @@
                 "codigo": "",
                 "stock": 2,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3127,7 +3127,7 @@
                 "codigo": "",
                 "stock": 2,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3138,7 +3138,7 @@
                 "codigo": "",
                 "stock": 4,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3149,7 +3149,7 @@
                 "codigo": "",
                 "stock": 0,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3160,7 +3160,7 @@
                 "codigo": "",
                 "stock": 8,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3171,7 +3171,7 @@
                 "codigo": "",
                 "stock": 2,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3182,7 +3182,7 @@
                 "codigo": "",
                 "stock": 1,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3193,7 +3193,7 @@
                 "codigo": "",
                 "stock": 2,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3204,7 +3204,7 @@
                 "codigo": "",
                 "stock": 1,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3215,7 +3215,7 @@
                 "codigo": "",
                 "stock": 2,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3226,7 +3226,7 @@
                 "codigo": "",
                 "stock": 1,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             },
@@ -3237,7 +3237,7 @@
                 "codigo": "",
                 "stock": 0,
                 "stockMinimo": 0,
-                "precioVenta": 5999.99,
+                "precioVenta": null,
                 "atributo1": "",
                 "atributo2": ""
             }
@@ -8405,7 +8405,7 @@
         "Artículo": 6,
         "Descripción": "TETINAS GRANDES X100 APROX.",
         "Unidad": "Pieza",
-        "Venta": "4200,00",
+        "Venta": "4300,00",
         "Descuento": "0,00",
         "Inventario": "948",
         "Disponible": "",
@@ -8447,7 +8447,7 @@
         "Artículo": 5,
         "Descripción": "TETINAS MEDIANAS X100 APROX",
         "Unidad": "Pieza",
-        "Venta": "3350,00",
+        "Venta": "3500,00",
         "Descuento": "0,00",
         "Inventario": "765",
         "Disponible": "",
